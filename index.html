@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dijoraj Sen Roy — Data Science &amp; Credit Risk</title>
+  <meta name="description" content="Data scientist with 3+ years building credit-risk and business-analytics solutions across BFSI. Shipped ML products nation-wide, including an $8M-revenue credit score used by 1,000+ lenders." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="constellation" aria-hidden="true"></canvas>
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav-logo" href="#top">DSR<span class="accent">.</span></a>
+    <nav class="nav-links" aria-label="Section navigation">
+      <a href="#work" data-section="work"><span class="nav-num">01</span> Work</a>
+      <a href="#skills" data-section="skills"><span class="nav-num">02</span> Skills</a>
+      <a href="#awards" data-section="awards"><span class="nav-num">03</span> Awards</a>
+      <a href="#contact" data-section="contact"><span class="nav-num">04</span> Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <p class="hero-kicker reveal">Kolkata, India · Data Science &amp; Credit Risk</p>
+      <h1 class="hero-title">
+        <span class="line reveal">Dijoraj</span>
+        <span class="line reveal delay-1">Sen&nbsp;Roy<span class="accent">.</span></span>
+      </h1>
+      <p class="hero-sub reveal delay-2">
+        I build <span class="highlight">credit-risk models</span> that ship nation-wide.
+        3+ years across BFSI — from raw bureau data to production ML consumed by
+        over a thousand lenders — now leading analytics &amp; risk-operations delivery at
+        <span class="highlight">EXL</span>.
+      </p>
+      <div class="hero-cta reveal delay-3">
+        <a class="btn btn-primary" href="#work">See my work</a>
+        <a class="btn btn-ghost" href="mailto:srdijoraj@gmail.com">Get in touch</a>
+      </div>
+
+      <div class="stats reveal delay-3" id="stats">
+        <div class="stat">
+          <span class="stat-num" data-count="8" data-prefix="$" data-suffix="M">$0M</span>
+          <span class="stat-label">revenue from one score (FY23–24)</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="1000" data-suffix="+">0+</span>
+          <span class="stat-label">lenders using my models</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="25" data-suffix="%">0%</span>
+          <span class="stat-label">market share captured</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="15" data-suffix="M">0M</span>
+          <span class="stat-label">rural borrowers targeted</span>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#work" aria-label="Scroll to work">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <h2 class="section-title reveal"><span class="section-num">01</span>Where I've worked</h2>
+
+      <div class="timeline">
+        <article class="job reveal">
+          <div class="job-when">Jul 2026 — Present</div>
+          <div class="job-body">
+            <h3 class="job-role">Lead Assistant Manager <span class="job-co">· EXL</span></h3>
+            <p>Leading analytics and risk-operations delivery, extending BFSI credit-risk
+              modeling expertise into people &amp; stakeholder management.</p>
+            <div class="tags"><span>Delivery Leadership</span><span>Credit Risk</span><span>Stakeholder Management</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-when">Nov 2023 — Apr 2026</div>
+          <div class="job-body">
+            <h3 class="job-role">Data Scientist <span class="job-co">· TransUnion CIBIL</span></h3>
+            <ul>
+              <li>Owned end-to-end development of <strong>NTC Score v2</strong> — shipped nation-wide,
+                adopted by 1,000+ financial institutions, generating <strong>$8M revenue</strong> and 25% market share.</li>
+              <li>Designed the New-to-Credit scorecard across Agriculture, Consumer Durable,
+                Personal &amp; Two-Wheeler loan segments; built the lookalike-modeling pipeline
+                and tuned XGBoost into production.</li>
+              <li>Developed <strong>India's first Grameen (Rural) Credit Score</strong> — a Union Budget 2025
+                initiative targeting ~15M microfinance borrowers; led GTM alongside CIBIL Score V4.</li>
+              <li>Engineered features for the Credit Vision Algorithm (CV4) feeding the core CIBIL
+                Score; led a team of 2 on NTC Score v2 roadmap.</li>
+            </ul>
+            <div class="tags"><span>XGBoost</span><span>PySpark</span><span>Scorecards</span><span>Team Lead</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-when">Jun 2022 — Nov 2023</div>
+          <div class="job-body">
+            <h3 class="job-role">Data &amp; Business Analyst, Credit Cards <span class="job-co">· Bajaj Finserv</span></h3>
+            <ul>
+              <li>Built Conversion Propensity &amp; New-to-Bank segmentation models (Logistic
+                Regression, XGBoost, GBM), validated via KS, PSI and ROC-AUC.</li>
+              <li>Led geo-spatial branch clustering (Constrained K-Means) improving sales-staff
+                allocation; ran RFM spend analysis powering targeted card-usage campaigns.</li>
+            </ul>
+            <div class="tags"><span>Propensity Models</span><span>K-Means</span><span>RFM</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-when">Jan 2021 — Jul 2021</div>
+          <div class="job-body">
+            <h3 class="job-role">Machine Learning Intern <span class="job-co">· Languify.in</span></h3>
+            <p>Built NLP &amp; deep-learning models (GPT-2, Transformers) for grammar-error and
+              speech-coherence tagging at an IIT-Bombay-founded ed-tech startup.</p>
+            <div class="tags"><span>NLP</span><span>Transformers</span><span>Deep Learning</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <h2 class="section-title reveal"><span class="section-num">02</span>What I work with</h2>
+      <div class="skills-grid reveal">
+        <span class="chip">Python</span>
+        <span class="chip">SQL</span>
+        <span class="chip">PySpark</span>
+        <span class="chip">TensorFlow &amp; Keras</span>
+        <span class="chip">PyTorch</span>
+        <span class="chip">Scikit-learn</span>
+        <span class="chip">Pandas · NumPy</span>
+        <span class="chip">Azure Databricks</span>
+        <span class="chip">Credit Risk Modeling</span>
+        <span class="chip">Predictive Modeling</span>
+        <span class="chip">Stakeholder Management</span>
+        <span class="chip">Banking Domain</span>
+      </div>
+
+      <div class="edu reveal">
+        <div class="edu-line">
+          <span class="edu-degree">B.Tech, Computer Science</span>
+          <span class="edu-school">SRM Institute of Science &amp; Technology, Chennai</span>
+          <span class="edu-meta">2018 – 2022 · CGPA 8.83</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AWARDS ============ -->
+    <section class="section" id="awards">
+      <h2 class="section-title reveal"><span class="section-num">03</span>Recognition</h2>
+      <div class="awards-grid">
+        <article class="card reveal">
+          <div class="card-year">2024</div>
+          <h3>WOW Award</h3>
+          <p>TransUnion CIBIL — for the nation-wide CV-NTC Score rollout.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-year">2023</div>
+          <h3>Heroes Award</h3>
+          <p>Bajaj Finance — AOP strategy &amp; geo-expansion model.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-year">—</div>
+          <h3>Kaggle Silver Medalist &amp; Expert</h3>
+          <p>Plus HackerEarth Health-Tech Runner-up out of 3,000 teams.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <h2 class="section-title reveal"><span class="section-num">04</span>Get in touch</h2>
+      <p class="contact-lead reveal">
+        Open to conversations about credit risk, ML in BFSI, and analytics leadership.
+      </p>
+      <a class="contact-email reveal" href="mailto:srdijoraj@gmail.com">srdijoraj@gmail.com</a>
+      <div class="contact-links reveal">
+        <a href="#" rel="noopener" target="_blank">LinkedIn</a>
+        <span class="dot">·</span>
+        <a href="#" rel="noopener" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Dijoraj Sen Roy · Kolkata, India</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
